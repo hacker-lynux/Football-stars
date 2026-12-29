@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #07140d;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 25px;
+    background: #102b19;
+}
+
+header h1 {
+    color: #21e66b;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+    letter-spacing: 3px;
+}
+
+#menu {
+    padding: 30px;
+}
+
+#menu h2 {
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 14px 20px;
+    margin: 7px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    background: #08752d;
+}
+
+#game {
+    display: none;
+}
+
+#stadium {
+    width: 100%;
+    height: 65vh;
+    min-height: 320px;
+    overflow: hidden;
+}
+
+#scoreboard {
+    padding: 15px;
+    font-size: 25px;
+    background: #14291a;
+}
+
+#timer {
+    margin-left: 20px;
+}
+
+#controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+#controls button {
+    min-width: 55px;
+    min-height: 48px;
+    touch-action: none;
+}

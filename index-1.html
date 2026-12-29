@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FOOTBALL STARS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>⚽ FOOTBALL STARS</h1>
+    <p>THE FUTURE OF FOOTBALL GAMING</p>
+</header>
+
+<div id="menu">
+
+    <h2>MAIN MENU</h2>
+
+    <button onclick="startGame(false)">
+        OFFLINE MATCH
+    </button>
+
+    <button onclick="startGame(true)">
+        ONLINE MATCH
+    </button>
+
+    <button onclick="showTransfers()">
+        TRANSFER MARKET
+    </button>
+
+    <button onclick="showSettings()">
+        GRAPHICS SETTINGS
+    </button>
+
+    <button onclick="showTeam()">
+        MY TEAM
+    </button>
+
+</div>
+
+<div id="game">
+
+    <div id="scoreboard">
+        <span id="homeScore">0</span>
+        -
+        <span id="awayScore">0</span>
+        <span id="timer">00:00</span>
+    </div>
+
+    <div id="stadium"></div>
+
+    <div id="controls">
+        <div>
+            <button id="up">▲</button>
+            <br>
+            <button id="left">◀</button>
+            <button id="down">▼</button>
+            <button id="right">▶</button>
+        </div>
+
+        <div>
+            <button id="pass">PASS</button>
+            <button id="shoot">SHOOT</button>
+            <button id="sprint">SPRINT</button>
+            <button id="tackle">TACKLE</button>
+        </div>
+    </div>
+
+    <button onclick="location.reload()">EXIT MATCH</button>
+
+</div>
+
+<script type="module" src="game.js"></script>
+
+</body>
+</html>
